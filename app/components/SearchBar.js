@@ -12,7 +12,7 @@ const cidades = [
 ]
 
 export default function SearchBar({ onSearch, loading }) {
-  const [cidade, setCidade] = useState('São Paulo')
+  const [cidade, setCidade] = useState('')
   const [isOpen, setIsOpen] = useState(false)
   
   const handleSubmit = (e) => {
